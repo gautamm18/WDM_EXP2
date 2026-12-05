@@ -42,6 +42,7 @@ G40,high,yes,excellent,yes
 7) Explorer shows many options. In that click on ‘open file’ and select the arff file
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
+<img width="1282" height="964" alt="image" src="https://github.com/user-attachments/assets/574209a7-82b2-454d-8d4a-edc82551349e" />
 
 
 ### Procedure for Association Rules:
@@ -54,4 +55,8 @@ G40,high,yes,excellent,yes
 
 ### OUTPUT:
 
+<img width="1742" height="1270" alt="image" src="https://github.com/user-attachments/assets/d6cd77c1-d203-48f6-98e5-8377d94ebf92" />
+
+
 ### RESULT: 
+Associate rules for the transcation dataset using Apriori Algorithm has been generated successfully.
